@@ -1,5 +1,6 @@
 Welcome to Git Practicals
 This is my first line in Git
 This is my second git file
-This is my Third file
-This is my fourth line
+This is my Third line of the file
+This is my fourth line of the file
+This is my fifth line of the file
